@@ -4,6 +4,8 @@ Practical troubleshooting for CRM builders, agency teams, and GoHighLevel (GHL) 
 
 Maintained by **Arham Tahir**, CRM automation specialist. This is an independent resource, not an official HighLevel product or support channel.
 
+**Start here:** [How to use the guides](HOW-TO-USE.md) · [CC BY 4.0 license](LICENSE.md) · [First troubleshooting guide](#fix-001-gohighlevel-creates-duplicate-opportunities-when-a-lead-submits-a-form-twice)
+
 ## Fix 001: GoHighLevel creates duplicate opportunities when a lead submits a form twice
 
 **Quick answer:** Check whether multiple workflows create the same opportunity, whether repeat submissions re-enter a workflow, and whether the creation step permits duplicates. Decide what makes an opportunity unique before changing any settings.
